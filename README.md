@@ -14,13 +14,15 @@ All pictures are straight from the game.
 
 ## Play it
 
-1. Go to **[Releases](../../releases/latest)** and download `Dustline.zip`.
+### [⬇ Download Dustline 0.3.0](../../archive/refs/heads/game.zip)
+
+1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
-3. Open the folder and run **Dustline.exe**.
+3. Open the folder and run **Start Dustline**. The first start puts a couple of big files together, then the game opens. After that you can use **Start Dustline** or **Dustline**, whichever you like.
 
 Windows may say it "protected your PC", because this is a small home-made game with no paid certificate. If you got it from this page, choose **More info**, then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 4 GB of free space while you unpack it. The download is around 1 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Fast** in the menu. The first start can take a little while.
+**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 6 GB of free space while you unpack it. The download is about 1.6 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Fast** in the menu. The first start can take a little while.
 
 ## What's in it
 
