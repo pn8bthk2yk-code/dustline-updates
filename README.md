@@ -2,19 +2,18 @@
 
 Motocross on real Suffolk ground. Ruts deepen as you ride them, sand drags at the wheels, mud closes up behind you, and the tyres squash like they have air in them.
 
-![Rushmere](pictures/rushmere.jpg)
+![Blackmire](pictures/blackmire.jpg)
 
 | | |
 |---|---|
-| ![Mildenhall](pictures/mildenhall.jpg) Mildenhall | ![Blackmire](pictures/blackmire.jpg) Blackmire, hard enduro |
-| ![Wattisfield](pictures/wattisfield.jpg) Wattisfield | ![Wildtracks](pictures/wildtracks.jpg) Wildtracks |
-| ![Blythburgh](pictures/blythburgh.jpg) Blythburgh | ![Blaxhall](pictures/blaxhall.jpg) Blaxhall |
+| ![Blaxhall](pictures/blaxhall.jpg) Blaxhall | ![Wildtracks](pictures/wildtracks.jpg) Wildtracks |
+| ![Wattisfield](pictures/wattisfield.jpg) Wattisfield | ![Blackmire](pictures/water.jpg) Blackmire, hard enduro |
 
 All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.3.0](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.4.0](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -22,7 +21,7 @@ All pictures are straight from the game.
 
 Windows may say it "protected your PC", because this is a small home-made game with no paid certificate. If you got it from this page, choose **More info**, then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 6 GB of free space while you unpack it. The download is about 1.6 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Fast** in the menu. The first start can take a little while.
+**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 6 GB of free space while you unpack it. The download is about 1.6 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Performance** in the menu. The first start can take a little while.
 
 ## What's in it
 
@@ -31,21 +30,22 @@ Windows may say it "protected your PC", because this is a small home-made game w
 | Track | What it's like |
 |---|---|
 | Ipswich | Through the middle of town, day or night. Tight, walled in, big jumps |
-| Rushmere | Narrow and twisty, with deep sand, down a hill and back up |
-| Blaxhall | Fast fields on the heath, then down through the trees into an old pit |
-| Mildenhall | Dark soil inside high banks. Soft, wet and rutted, with real mud |
-| Blythburgh | An old gravel pit. Deep sand most of the way round |
-| Wattisfield | A grass valley with firm soil, long climbs and a muddy bottom |
-| Wildtracks | Pale sand lanes packed tightly together, one jump after another |
-| **Blackmire** | Hard enduro, on your own. A narrow trail through a wood, about ten minutes round: big puddles, deep mud, logs, stones, a stream and steep banks |
+| Rushmere | Firm orange earth full of stones, cut into the side of a hill. Long rises, no sand |
+| Blaxhall | Fast fields on the heath, then down through the trees into an old pit. Sandy brown earth, very wide, cut into long grooves |
+| Mildenhall | Sandy on top and hard underneath, inside high banks. Deep ruts, sand berms and big built jumps |
+| Blythburgh | An old gravel pit. Dark, damp and grooved from side to side, with corners that keep doubling back |
+| Wattisfield | A grass valley with firm soil, long climbs and a big drop |
+| Wildtracks | Sandy lanes packed tightly together, one jump after another. Brown where you ride, loose and pale at the sides |
+| **Blackmire** | Enduro, on your own, about ten minutes round. Fast loops round the crops, then a steep wet wood full of roots, logs and mud. Laid out like a real Welsh race |
 
 The six country tracks use real ground heights, so the hills are the real hills. The jumps are ours, and Blackmire is made up.
 
 **Ground that behaves**
 
-- **Dirt:** ruts get deeper, banks build up, and rain fills them
+- **Balance:** the bike stands up only because you steer it. It takes about a second to lean right over, the back can step out, and a slide that grips again can throw you
+- **Dirt:** ruts get deeper, banks build up, and rain fills them. The groove is where the grip is
 - **Sand:** drags at you, worst when you shut the gas. Keep it on, sit back, and you skim over the top
-- **Water:** big puddles throw up sheets of spray, and deep ones drag you nearly to a stop
+- **Water:** you leave a wake that spreads, turns back at the banks and settles. The trees and sky show in it, it goes brown where you stir it up, and deep pools drag you nearly to a stop
 - **Mud:** you sink if you dawdle, tyres clog and lose grip until you spin them clean, and ruts slowly close up again. Any loose dirt turns to mud if it rains long enough
 - **Tyres:** flatten where they touch, bulge at the sides, squash on landing and roll in corners
 - **Muck:** builds up on you and the bike over a race, in the colour of the track. It adds weight too
@@ -56,7 +56,10 @@ The six country tracks use real ground heights, so the hills are the real hills.
 - Six made-up makes of bike, each a little different
 - Your weight changes how the bike rides
 - Motocross bikes have no lights, enduro bikes do
-- Weather that changes while you ride
+- Weather that changes while you ride, or pick sun, cloud, rain or **snow**
+- Tricks, whips, proper falls, and gears you can change by hand
+- Sliders for how everything rides, with the numbers showing, if you like to tinker
+- Every picture setting explained in plain words, and a slider for how wide you see in first person
 
 **Racing**
 
@@ -78,7 +81,11 @@ It's an early version, single player for now, and still being worked on.
 | Rear brake | R1 | RB | Space |
 | Clutch | L1 or Cross | LB or A | Shift |
 | Steer | Left stick | Left stick | A D |
-| Lean and whip | Right stick | Right stick | Q E |
+| Move your weight, whip | Right stick | Right stick | Q E |
+| Trick, in the air | Square + stick | X + stick | F + W A S D |
+| Let go of the bike | Hold Circle | Hold B | Hold B |
+| Gears, if by hand | D-pad up, down | D-pad up, down | X Z |
+| Sliders | L1 when paused | LB when paused | F1 |
 | Camera | Triangle | Y | C |
 | Back on the track | Create | View | R |
 | Pause | Options | Start | P |
@@ -86,7 +93,7 @@ It's an early version, single player for now, and still being worked on.
 - **Jump further:** pull the stick back up the face of the jump and let go at the lip.
 - **Scrub:** keep it held back and lean to one side at the lip.
 - **Whip:** right stick sideways in the air. Bring it straight before you land.
-- **Landed crooked?** Lean the other way, quickly, and you can save it.
+- **Turn early:** the bike needs a moment to tip in.
 - **Stuck in mud?** Ease off, then feed the gas in gently. Spinning only digs you deeper.
 
 Controllers are new and have had little testing. If yours does something odd, say so in [Issues](../../issues).
