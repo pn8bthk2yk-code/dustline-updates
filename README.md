@@ -12,7 +12,7 @@ A motocross race through the middle of Ipswich. The streets are filled with dirt
 
 Windows may say it "protected your PC", because this is a small home-made game with no paid certificate. If you got it from this page, choose **More info**, then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 1 GB of space. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Fast** in the menu. The first start can take a little while.
+**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 3 GB of free space while you unpack it. The download is 780 MB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Fast** in the menu. The first start can take a little while.
 
 ## What's in it
 
@@ -49,7 +49,7 @@ Controllers are new and have had little testing. If yours does something odd, sa
 
 ## Updates
 
-The game checks this page when it starts, downloads anything new, and puts it on when you close it. Updates are signed, and the game refuses any that aren't. It sends nothing about you, though GitHub sees the request like any website does.
+The game checks this page when it starts, downloads anything new, and puts it on when you close it. Big updates can take a few minutes, so leave the game open until it says one is ready. Updates are signed, and the game refuses any that aren't. It sends nothing about you, though GitHub sees the request like any website does.
 
 ## Credits
 
