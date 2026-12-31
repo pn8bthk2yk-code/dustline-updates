@@ -14,7 +14,7 @@ All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.4.2](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.5.0](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -44,6 +44,7 @@ The six country tracks use real ground heights, so the hills are the real hills.
 **Ground that behaves**
 
 - **Balance:** the bike stands up only because you steer it. It leans as quickly as real riders do, the back can step out, and a slide that grips again can throw you
+- **Suspension:** front and back work on their own. The front dives on the brakes, the back squats on the gas, small bumps get soaked up, and big landings use all the travel and stay down
 - **Ruts:** each corner has one main one, sloping in gently from the inside with a wall on the outside, about as deep as on a real track. Lean to suit your speed and it carries you round like a rail. Gas picks the bike up, a touch of front brake lets it down, the back brake stands it up, and holding it on pops the back wheel out
 - **Dirt:** ruts wear in as everyone rides, and rain fills them
 - **Sand:** drags at you, worst when you shut the gas. Keep it on, sit back, and you skim over the top
