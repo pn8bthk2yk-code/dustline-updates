@@ -7,13 +7,14 @@ Motocross on real Suffolk ground. Ruts deepen as you ride them, sand drags at th
 | | |
 |---|---|
 | ![Blaxhall](pictures/blaxhall.jpg) Blaxhall | ![Wildtracks](pictures/wildtracks.jpg) Wildtracks |
+| ![Corner](pictures/corner.jpg) Laid over in a corner | ![First person](pictures/firstperson.jpg) From inside the helmet |
 | ![Wattisfield](pictures/wattisfield.jpg) Wattisfield | ![Blackmire](pictures/water.jpg) Blackmire, hard enduro |
 
 All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.4.0](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.4.1](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -42,8 +43,9 @@ The six country tracks use real ground heights, so the hills are the real hills.
 
 **Ground that behaves**
 
-- **Balance:** the bike stands up only because you steer it. It takes about a second to lean right over, the back can step out, and a slide that grips again can throw you
-- **Dirt:** ruts get deeper, banks build up, and rain fills them. The groove is where the grip is
+- **Balance:** the bike stands up only because you steer it. It leans as quickly as real riders do, the back can step out, and a slide that grips again can throw you
+- **Ruts:** long ones run right through the corners, about as deep as on a real track, with a wall on the outside. Lean to suit your speed and one carries you round like a rail. Stay too upright and you climb out, open the gas and it stands you up, lock the back brake and the back wheel pops out
+- **Dirt:** ruts wear in as everyone rides, and rain fills them
 - **Sand:** drags at you, worst when you shut the gas. Keep it on, sit back, and you skim over the top
 - **Water:** you leave a wake that spreads, turns back at the banks and settles. The trees and sky show in it, it goes brown where you stir it up, and deep pools drag you nearly to a stop
 - **Mud:** you sink if you dawdle, tyres clog and lose grip until you spin them clean, and ruts slowly close up again. Any loose dirt turns to mud if it rains long enough
@@ -57,6 +59,7 @@ The six country tracks use real ground heights, so the hills are the real hills.
 - Your weight changes how the bike rides
 - Motocross bikes have no lights, enduro bikes do
 - Weather that changes while you ride, or pick sun, cloud, rain or **snow**
+- Riders move like real ones: hips back on the brakes, then forward on the seat, inside boot out and outside elbow up as the bike lays over
 - Tricks, whips, proper falls, and gears you can change by hand
 - Sliders for how everything rides, with the numbers showing, if you like to tinker
 - Every picture setting explained in plain words, and a slider for how wide you see in first person
