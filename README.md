@@ -14,7 +14,7 @@ All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.5.0](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.5.1](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -30,7 +30,7 @@ Windows may say it "protected your PC", because this is a small home-made game w
 
 | Track | What it's like |
 |---|---|
-| Ipswich | Through the middle of town, day or night. Tight, walled in, big jumps |
+| Ipswich | 1.2 km round the middle of town, traced street by street from the real map, day or night. A rhythm lane to double or triple, one very big jump, whoops down Falcon Street and deep sand up Queen Street. Streets are wider than in real life |
 | Rushmere | Firm orange earth full of stones, cut into the side of a hill. Long rises, no sand |
 | Blaxhall | Fast fields on the heath, then down through the trees into an old pit. Sandy brown earth, very wide, cut into long grooves |
 | Mildenhall | Sandy on top and hard underneath, inside high banks. Deep ruts, sand berms and big built jumps |
