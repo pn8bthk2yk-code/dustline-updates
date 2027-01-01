@@ -14,7 +14,7 @@ All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.5.1](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.5.2](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -44,6 +44,8 @@ The six country tracks use real ground heights, so the hills are the real hills.
 **Ground that behaves**
 
 - **Balance:** the bike stands up only because you steer it. It leans as quickly as real riders do, the back can step out, and a slide that grips again can throw you
+- **Gas:** roll it on and the tyre digs in and drives, snatch it and it just spins. Gas up the face of a jump lifts the nose, shutting off drops it, most of all on a four-stroke. Pulling the clutch in saves it
+- **Your weight:** forward makes the front bite and turn, back takes weight off it. Brake with your weight back or the rear steps out
 - **Suspension:** front and back work on their own. The front dives on the brakes, the back squats on the gas, small bumps get soaked up, and big landings use all the travel and stay down
 - **Ruts:** each corner has one main one, sloping in gently from the inside with a wall on the outside, about as deep as on a real track. Lean to suit your speed and it carries you round like a rail. Gas picks the bike up, a touch of front brake lets it down, the back brake stands it up, and holding it on pops the back wheel out
 - **Dirt:** ruts wear in as everyone rides, and rain fills them
@@ -56,6 +58,7 @@ The six country tracks use real ground heights, so the hills are the real hills.
 **Bikes and riders**
 
 - Seven engines: 125, 250 and 500 two-stroke, 250, 350 and 450 four-stroke, and electric. Everyone in the race rides the same size as you
+- Riders move like real ones: nearly upright on the flat, hips back and chest down on a short face, backside over the mudguard on the brakes
 - Six made-up makes of bike, each a little different
 - Your weight changes how the bike rides
 - Motocross bikes have no lights, enduro bikes do
