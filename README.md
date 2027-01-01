@@ -1,20 +1,20 @@
 # Dustline
 
-Motocross on real Suffolk ground. Ruts deepen as you ride them, sand drags at the wheels, mud closes up behind you, and the tyres squash like they have air in them.
+Motocross on real Suffolk ground, and a real green lane in Wales. Ruts deepen as you ride them, sand drags at the wheels, mud closes up behind you, and the tyres squash like they have air in them.
 
-![Blackmire](pictures/blackmire.jpg)
+![Strata Florida](pictures/strata.jpg)
 
 | | |
 |---|---|
 | ![Blaxhall](pictures/blaxhall.jpg) Blaxhall | ![Wildtracks](pictures/wildtracks.jpg) Wildtracks |
 | ![Corner](pictures/corner.jpg) Laid over in a corner | ![First person](pictures/firstperson.jpg) From inside the helmet |
-| ![Wattisfield](pictures/wattisfield.jpg) Wattisfield | ![Blackmire](pictures/water.jpg) Blackmire, hard enduro |
+| ![Wattisfield](pictures/wattisfield.jpg) Wattisfield | ![Strata Florida](pictures/ford.jpg) A ford on Strata Florida |
 
 All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.5.2](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.5.3](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -22,7 +22,7 @@ All pictures are straight from the game.
 
 Windows may say it "protected your PC", because this is a small home-made game with no paid certificate. If you got it from this page, choose **More info**, then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 6 GB of free space while you unpack it. The download is about 1.6 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Performance** in the menu. The first start can take a little while.
+**You need:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 8 GB of free space while you unpack it. The download is about 2 GB. It has only been tested on a Radeon RX 6750 XT with a Ryzen 7 5800X3D. If it runs slowly, set **Picture** to **Performance** in the menu. The first start can take a little while.
 
 ## What's in it
 
@@ -37,9 +37,11 @@ Windows may say it "protected your PC", because this is a small home-made game w
 | Blythburgh | An old gravel pit. Dark, damp and grooved from side to side, with corners that keep doubling back |
 | Wattisfield | A grass valley with firm soil, long climbs and a big drop |
 | Wildtracks | Sandy lanes packed tightly together, one jump after another. Brown where you ride, loose and pale at the sides |
-| **Blackmire** | Enduro, on your own, about ten minutes round. Fast loops round the crops, then a steep wet wood full of roots, logs and mud. Laid out like a real Welsh race |
+| **Strata Florida** | Enduro, on your own, start to finish. Nearly 7 km of a real green lane in the hills of mid Wales: slate, mud, long brown puddles and the fords of the Tywi. About ten minutes, and your best times are kept |
 
-The six country tracks use real ground heights, so the hills are the real hills. The jumps are ours, and Blackmire is made up.
+The six country tracks use real ground heights, so the hills are the real hills. The jumps are ours.
+
+Strata Florida follows the real lane from the forest road down past Moel Prysgau and the river to the ford at Nant Tadarn. The hills, streams and the edges of the forest are where they really are, from a laser survey. The puddles, stones, gates and fences are placed to look right, not copied one by one.
 
 **Ground that behaves**
 
@@ -113,6 +115,7 @@ The game checks this page when it starts, downloads anything new, and puts it on
 
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database License. Building heights, shop fronts and shop names are invented.
 - Ground heights for the country tracks: contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). © Environment Agency 2022, LIDAR Composite DTM. Broader heights: EU-DEM, produced using Copernicus data and information funded by the European Union.
+- Strata Florida: ground and tree heights from the [Welsh Government LiDAR survey](https://datamap.gov.wales) under the Open Government Licence v3.0. The lane and streams are from OpenStreetMap.
 - The country tracks are likenesses of real places, traced from the air. They are not made, approved or checked by the venues or clubs, and they are not exact.
 - Ground, bark and stone photographs from [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 - Made with Unreal Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
