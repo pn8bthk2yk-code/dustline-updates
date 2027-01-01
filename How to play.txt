@@ -1,0 +1,69 @@
+DUSTLINE
+
+Double-click Start Dustline to play. Keep this whole folder together if you move it.
+Windows may say it protected your PC: choose More info, then Run anyway.
+If it runs slowly, set Picture to Performance in the menu.
+
+                    PS5 pad            Xbox pad           Keyboard
+Gas                 R2                 RT                 W
+Front brake         L2                 LT                 S
+Rear brake          R1                 RB                 Space
+Clutch              L1 or Cross        LB or A            Shift
+Steer               Left stick         Left stick         A D
+Move your weight    Right stick        Right stick        Q E
+Trick, in the air   Square + stick     X + stick          F + W A S D
+Let go of the bike  Hold Circle        Hold B             Hold B
+Gears, by hand      D-pad up, down     D-pad up, down     X, Z
+Camera              Triangle           Y                  C
+Back on the track   Create             View               R
+Skip the weather    D-pad right        D-pad right        T
+Pause               Options            Start              P
+Sliders             L1 when paused     LB when paused     F1 any time
+Race again          Square             X                  Enter
+Main menu*          Triangle           Y                  C
+* when paused or after the finish
+
+The menu shows the buttons for whatever you are holding. You can choose:
+  Track        seven race tracks, and Strata Florida, an enduro you ride alone
+  Laps         1 to 99. Hold left or right to go quickly
+  Engine       125, 250 or 500 two-stroke, 250, 350 or 450 four-stroke, or electric
+  Bike         six makes, each a little different
+  Your weight  50 to 115 kg, and you can feel it
+  Gears        automatic, or change them by hand
+  Rivals       easy, medium or hard. They ride the same size as you
+  Weather      changing, sunny, cloudy, rain or snow
+  Picture      Performance, Balanced or Quality. Enter, Cross or A opens every setting,
+               and the width of view in first person
+  Developer    sliders for how everything rides. Laps with sliders moved are not kept
+               The camera ones are fine to move
+
+The bike really balances. It tips under its own weight and needs a moment to lean right over,
+so start your turn early. Ease off the gas if the back steps out.
+In a rut, lean to suit your speed and it carries you round. Too upright and you climb out.
+Gas stands the bike up, shutting off drops it in. Do not lock the back brake while you are leaned over.
+A little front brake lets it down and keeps the front wheel in. Brake before the rut, not in it.
+If your wheels end up in two different ruts, stay on the gas. Shutting off is what throws you.
+Roll the gas on. Snatch it open and the tyre only spins.
+Keep steady gas up a jump. Shut off on the face and the nose drops, unless you pull the clutch in.
+Lean forward to turn tighter. Lean back when you brake.
+Jump further: pull either stick back up the face of the jump, let go at the lip.
+Scrub: keep it held back and lean to one side at the lip. You stay low and fast.
+Whip: right stick sideways in the air. Bring it nearly straight before you land.
+Tricks: hold the button and pick with the stick. Be back on before you land.
+Sand: keep the gas on and sit back. Shut it and the bike sinks.
+Mud: ease the gas in. Spinning the wheel only digs you deeper.
+
+Ten riders in a race, and they all want to win. The ruts stay where you cut them and fill with rain.
+Your ten best times at each track are kept on the menu. Strata Florida runs from
+start to finish: nearly seven kilometres, about ten minutes, no laps.
+
+Updates come by themselves. Leave the game open for a few minutes if one is downloading,
+then it goes on when you close the game.
+
+The country tracks are likenesses of real places, not connected with or approved by the venues.
+Ground heights: contains public sector information licensed under the Open Government Licence v3.0,
+(c) Environment Agency 2022. EU-DEM, produced using Copernicus data and information funded by the European Union.
+Map data (c) OpenStreetMap contributors, Open Database License, openstreetmap.org/copyright
+Ground and stone photographs from Poly Haven and ambientCG, CC0.
+Made with Unreal Engine. Unreal Engine, Copyright 1998-2026, Epic Games, Inc. All rights reserved.
+Strata Florida: contains Welsh Government LiDAR (DataMapWales) under the Open Government Licence v3.0.

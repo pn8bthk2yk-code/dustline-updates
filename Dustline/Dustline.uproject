@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{94FD65EF-40F5-3E8C-8506-1C996FE799B3}",
+	"Category": "Games",
+	"Description": "Dustline motocross",
+	"Plugins": [
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "Dustline",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
