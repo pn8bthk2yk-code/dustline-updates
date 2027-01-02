@@ -14,7 +14,7 @@ All pictures are straight from the game.
 
 ## Play it
 
-### [⬇ Download Dustline 0.5.4](../../archive/refs/heads/game.zip)
+### [⬇ Download Dustline 0.5.5](../../archive/refs/heads/game.zip)
 
 1. Click the link above. It's a big one, so give it a while.
 2. Right-click the zip and choose **Extract All**. Don't run the game from inside the zip.
@@ -101,7 +101,8 @@ It's an early version, single player for now, and still being worked on.
 
 - **Jump further:** pull the stick back up the face of the jump and let go at the lip.
 - **Scrub:** keep it held back and lean to one side at the lip.
-- **Whip:** right stick sideways in the air. Bring it straight before you land.
+- **Whip:** lean and push a stick sideways while you are still on the face of the jump. How far you push is how far it goes. Gas off and it hangs out, gas on and it comes round sooner. Steer the other way to bring it back straight before you land.
+- **Scrub:** lay it right over at the lip with your weight back and you stay lower.
 - **In the air:** gas lifts the nose, a quick dab of the rear brake drops it, and leaning tips it while you hold it. Get back on the gas before you land, and do not hold the brake all the way down.
 - **Turn early:** the bike needs a moment to tip in.
 - **Stuck in mud?** Ease off, then feed the gas in gently. Spinning only digs you deeper.
